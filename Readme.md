@@ -2,6 +2,8 @@
 
 This project allows users to upload a video and ask natural language questions about its content. The system processes the video by extracting key visual segments, generating captions, transcribing the audio, and then uses AI models to answer user queries based on the combined visual and auditory information.
 
+Demo: https://drive.google.com/file/d/11on5OfnPut-MIQvr2JUDyLY3KmXn_yNw/view?usp=sharing
+
 ## Features
 
 *   **Video Upload:** Accepts various video formats.
